@@ -1,7 +1,7 @@
 services:
   controller:
     restart: always
-    image: confluentinc/cp-server:8.0.3
+    image: confluentinc/cp-kafka:8.0.3
     hostname: controller
     container_name: controller
     networks:
@@ -20,7 +20,7 @@ services:
 
   broker:
     restart: always
-    image: confluentinc/cp-server:8.0.3
+    image: confluentinc/cp-kafka:8.0.3
     hostname: broker
     container_name: broker
     ports:
